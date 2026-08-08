@@ -2,3 +2,7 @@
 *.log
 node_modules
 *.pem
+tmp
+temp
+tmp/worktrees
+temp/worktrees
